@@ -24,9 +24,9 @@ concurrency:
 permissions:
   contents: read
 
-# Runner images are pinned to ubuntu-24.04 on purpose: "ubuntu-latest" moved to 26.04, which the pinned Playwright
-# (1.56.1) cannot install its browser dependencies on. When Playwright is upgraded (Dependabot proposes it), move
-# the images up deliberately, one job at a time, instead of having them change under the build.
+# Runner images are pinned to ubuntu-24.04 on purpose: "ubuntu-latest" moved to 26.04, which Playwright 1.56.1
+# could not install its browser dependencies on. Playwright is now 1.65.1; move the images up deliberately, one
+# job at a time, instead of having them change under the build.
 jobs:
   backend:
     name: Backend (Spring Boot, JUnit)
